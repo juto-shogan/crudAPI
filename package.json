@@ -1,0 +1,32 @@
+{
+  "name": "crudapi",
+  "version": "1.0.0",
+  "description": "A basic CRUD API",
+  "main": "starter.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "CRUD",
+    "API"
+  ],
+  "homepage": "https://github.com/juto-shogan/crudAPI#readme",
+  "bugs": {
+    "url": "https://github.com/juto-shogan/crudAPI/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/juto-shogan/crudAPI.git"
+  },
+  "license": "ISC",
+  "author": "juto-shogan",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "mongoose": "^8.17.2",
+    "nodemon": "^3.1.10"
+  }
+}
